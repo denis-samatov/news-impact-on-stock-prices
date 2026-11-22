@@ -2,6 +2,25 @@
 
 **This is a university term-paper project** (a "курсовая работа" for a Financial Mathematics course), not a production system or a validated research result. It investigates whether news sentiment correlates with, and can help forecast, movements in Russian stock prices, using SBER, GAZP, LKOH, and MTSS as the tickers studied.
 
+<p align="center">
+  <a href="model/main.ipynb"><img alt="Open the forecast notebook" src="https://img.shields.io/badge/Open%20the%20forecast%20notebook-0F766E?style=for-the-badge" height="32"></a>
+  <a href="#methodology-and-temporal-split"><img alt="Inspect the time split" src="https://img.shields.io/badge/Inspect%20the%20time%20split-1D4ED8?style=for-the-badge" height="32"></a>
+  <a href="#corrected-offline-acceptance-path"><img alt="Run offline checks" src="https://img.shields.io/badge/Run%20offline%20checks-6D28D9?style=for-the-badge" height="32"></a>
+</p>
+
+<details>
+<summary>Follow the experiment from data to evaluation</summary>
+
+| Step | What to inspect |
+| --- | --- |
+| Collect | [Data sources and scope](#data-sources-and-scope) identifies the news and prices used in each notebook. |
+| Compare | [Sentiment notebook](model/sentiment_analysis_models.ipynb) compares translated FinBERT with Russian-text approaches. |
+| Evaluate | [Forecast notebook](model/main.ipynb) compares LSTMs with and without sentiment using a chronological split. |
+
+Read the [data-fidelity note](#methodology-and-temporal-split) before interpreting the saved RMSE values.
+
+</details>
+
 ## Project Goals
 - Analyze how specific types of news events correlate with changes in stock prices.
 - Apply machine learning models to understand the potential for forecasting based on news data.
