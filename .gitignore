@@ -17,3 +17,4 @@ get_stocks/stock_data
 __pycache__/
 .pytest_cache/
 *.py[cod]
+.env
